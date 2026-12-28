@@ -1,0 +1,26 @@
+# All in One Smart Calculator
+
+> A calculator app for iPhone, iPad and Mac. The calculator is free. Split a bill, compare unit prices, make PDF quotes and invoices, plot graphs and practice 20,000 math problems.
+
+- **See the answer before you press =.** The result follows your input as you type, so a wrong key shows up right away.
+- **Type a formula, see the curve.** Draw up to 3 curves together. Pinch to zoom and tap to read a value.
+- **Fair at the table, smart at the store.** Leave out what someone already paid, then split the rest. Compare two products of different sizes at the same amount, even in different units.
+- **Solve it, miss it, get it.** 20,000 problems in 40 topics, from elementary school to college entrance. Every mistake comes with step-by-step working.
+- **Quotes and invoices on one A4 page.** Make a PDF with the date, issuer and recipient on the spot.
+
+## Web calculators
+
+- [Percentage Calculator](https://truenorthlab.github.io/smart-calculator/en/percent/): Find a percentage of a number, what percent one number is of another, and the percent increase or decrease. Formulas and examples included.
+- [Discount Calculator](https://truenorthlab.github.io/smart-calculator/en/discount/): Enter a price and a discount to see what you pay and what you save. It also handles an extra discount on top, such as 20% off plus another 10%.
+- [Bill Splitter](https://truenorthlab.github.io/smart-calculator/en/split/): Split a bill with tip between any number of people. Leave out what someone already paid and round each share up to 1, 5 or 10.
+- [Unit Price Calculator](https://truenorthlab.github.io/smart-calculator/en/unit-price/): Compare two products of different sizes and units by price per 100 g, 100 mL or item. Multipacks work too.
+- [Date Calculator](https://truenorthlab.github.io/smart-calculator/en/days/): Count the days between two dates, or find the date a number of days from any day. The count including the first day is shown too.
+
+## Pages
+
+- [App Store](https://apps.apple.com/app/id6762111699): Download for iPhone, iPad and Mac
+- [Privacy Policy](https://truenorthlab.github.io/smart-calculator/en/privacy.html): Your calculations stay on your device.
+- [日本語](https://truenorthlab.github.io/smart-calculator/ja/): iPhone・iPad・Macの電卓アプリ。計算はずっと無料。消費税、割り勘、単価比較、見積書・請求書のPDF、20,000問の数学問題集もひとつにまとめました。
+- [한국어](https://truenorthlab.github.io/smart-calculator/ko/): iPhone·iPad·Mac 계산기 앱. 계산기는 무료입니다. 월급 실수령액, 더치페이, 단위 가격 비교, 견적서·청구서 PDF, 20,000문항 수학 문제집을 하나에 담았습니다.
+- [Español](https://truenorthlab.github.io/smart-calculator/es/): App de calculadora para iPhone, iPad y Mac. La calculadora es gratuita. IVA, cuenta dividida, precio unitario, presupuestos y facturas en PDF y 20.000 problemas de matemáticas.
+- [हिन्दी](https://truenorthlab.github.io/smart-calculator/hi/): iPhone, iPad और Mac के लिए कैलकुलेटर ऐप। कैलकुलेटर मुफ़्त है। बिल बाँटें, यूनिट प्राइस की तुलना करें, कोटेशन और इनवॉइस की PDF बनाएँ और गणित के 20,000 सवाल हल करें।

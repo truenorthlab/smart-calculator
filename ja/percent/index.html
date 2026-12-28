@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>パーセント計算 | 何%か、何%増えたか</title>
+<meta name="description" content="全体の何%がいくつか、部分が全体の何%か、はじめより何%増減したかをその場で計算します。計算式と例もあります。">
+<meta name="theme-color" content="#100f1e">
+<meta name="apple-itunes-app" content="app-id=6762111699, app-argument=smartcalc://calculator">
+<link rel="canonical" href="https://truenorthlab.github.io/smart-calculator/ja/percent/">
+<link rel="alternate" hreflang="ja" href="https://truenorthlab.github.io/smart-calculator/ja/percent/">
+<link rel="alternate" hreflang="ko" href="https://truenorthlab.github.io/smart-calculator/ko/percent/">
+<link rel="alternate" hreflang="en" href="https://truenorthlab.github.io/smart-calculator/en/percent/">
+<link rel="alternate" hreflang="es" href="https://truenorthlab.github.io/smart-calculator/es/percent/">
+<link rel="alternate" hreflang="hi" href="https://truenorthlab.github.io/smart-calculator/hi/percent/">
+<link rel="alternate" hreflang="x-default" href="https://truenorthlab.github.io/smart-calculator/en/percent/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="スマート電卓">
+<meta property="og:title" content="パーセント計算 | 何%か、何%増えたか">
+<meta property="og:description" content="全体の何%がいくつか、部分が全体の何%か、はじめより何%増減したかをその場で計算します。計算式と例もあります。">
+<meta property="og:url" content="https://truenorthlab.github.io/smart-calculator/ja/percent/">
+<meta property="og:image" content="https://truenorthlab.github.io/smart-calculator/assets/og/ja.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="32x32" href="../../assets/icon/32.png">
+<link rel="apple-touch-icon" href="../../assets/icon/180.png">
+<link rel="stylesheet" href="../../assets/style.css?v=0155d388b9">
+<script src="../../assets/tools.js?v=ac7165d1b1" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "パーセント計算", "description": "全体の何%がいくつか、部分が全体の何%か、はじめより何%増減したかをその場で計算します。計算式と例もあります。", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "inLanguage": "ja", "url": "https://truenorthlab.github.io/smart-calculator/ja/percent/", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "TrueNorthLabs", "url": "https://www.tnorthlabs.com/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "スマート電卓", "item": "https://truenorthlab.github.io/smart-calculator/ja/"}, {"@type": "ListItem", "position": 2, "name": "パーセント計算", "item": "https://truenorthlab.github.io/smart-calculator/ja/percent/"}]}]}</script>
+</head>
+<body>
+
+
+<header class="mast"><div class="wrap mast-inner">
+  <a class="brand" href="../"><img class="app-icon" src="../../assets/icon/180.png" width="180" height="180" alt=""><strong>スマート電卓</strong></a>
+  <nav class="sections"><a href="../#features">できること</a><a href="../#tools">ツール一覧</a><a href="../#pro">無料とPro</a><a href="../#faq">よくある質問</a></nav>
+  <details class="switcher">
+    <summary aria-label="言語 · 日本語">
+      <span>言語</span><b>日本語</b>
+      <b class="language-code">JA</b>
+    </summary>
+    <ul class="languages"><li><a href="../../ja/percent/" lang="ja" hreflang="ja" aria-current="page">日本語</a></li><li><a href="../../ko/percent/" lang="ko" hreflang="ko">한국어</a></li><li><a href="../../en/percent/" lang="en" hreflang="en">English</a></li><li><a href="../../es/percent/" lang="es" hreflang="es">Español</a></li><li><a href="../../hi/percent/" lang="hi" hreflang="hi">हिन्दी</a></li></ul>
+  </details>
+</div></header>
+<main class="tool-page">
+  <div class="wrap">
+    <nav class="crumbs"><a href="../">スマート電卓</a><span aria-current="page">パーセント計算</span></nav>
+    <div class="tool-intro"><h1 id="tool-title">パーセント計算</h1><p>全体の何%か、何%増えたか減ったかをその場で計算します。</p></div>
+    <noscript><p>計算するには、ブラウザのJavaScriptをオンにしてください。</p></noscript>
+    <div class="tool-forms">
+<form id="percent-1" class="tool-form" data-tool="percentOf" aria-labelledby="percent-1-title">
+  <h2 id="percent-1-title">全体の何%はいくつ？</h2><div class="inputs"><div class="fields"><div class="field decimal"><label for="percentOf-whole">全体</label><input id="percentOf-whole" name="whole" value="8,000" autocomplete="off" inputmode="decimal" maxlength="24"></div><div class="field decimal"><label for="percentOf-rate">割合 (%)</label><input id="percentOf-rate" name="rate" value="15" autocomplete="off" inputmode="decimal" maxlength="24"></div></div></div>
+  <dl class="answers"><div class="answer main"><dt>値</dt><dd><output name="result" for="percentOf-whole percentOf-rate">—</output></dd></div></dl>
+  <div class="errors" role="status"><p data-error="unreadable" hidden>数として読めない欄があります。数字と小数点だけで入力してください。</p></div>
+</form>
+<form id="percent-2" class="tool-form" data-tool="percentRatio" aria-labelledby="percent-2-title">
+  <h2 id="percent-2-title">全体の何%？</h2><div class="inputs"><div class="fields"><div class="field decimal"><label for="percentRatio-part">部分</label><input id="percentRatio-part" name="part" value="45" autocomplete="off" inputmode="decimal" maxlength="24"></div><div class="field decimal"><label for="percentRatio-whole">全体</label><input id="percentRatio-whole" name="whole" value="60" autocomplete="off" inputmode="decimal" maxlength="24"></div></div></div>
+  <dl class="answers"><div class="answer main"><dt>割合</dt><dd><output name="result" for="percentRatio-part percentRatio-whole" data-suffix="%">—</output></dd></div></dl>
+  <div class="errors" role="status"><p data-error="zero" hidden>全体が0のときは割合を出せません。</p><p data-error="unreadable" hidden>数として読めない欄があります。数字と小数点だけで入力してください。</p></div>
+</form>
+<form id="percent-3" class="tool-form" data-tool="percentChange" aria-labelledby="percent-3-title">
+  <h2 id="percent-3-title">何%増えた？減った？</h2><div class="inputs"><div class="fields"><div class="field decimal"><label for="percentChange-before">はじめの値</label><input id="percentChange-before" name="before" value="4,000" autocomplete="off" inputmode="decimal" maxlength="24"></div><div class="field decimal"><label for="percentChange-after">あとの値</label><input id="percentChange-after" name="after" value="4,600" autocomplete="off" inputmode="decimal" maxlength="24"></div></div></div>
+  <dl class="answers"><div class="answer main"><dt>増減率</dt><dd><output name="result" for="percentChange-before percentChange-after" data-suffix="%">—</output></dd></div></dl>
+  <div class="errors" role="status"><p data-error="zero" hidden>はじめの値が0のときは増減率を出せません。</p><p data-error="unreadable" hidden>数として読めない欄があります。数字と小数点だけで入力してください。</p></div>
+</form></div>
+    <p class="stays">入力した数字はこのページの中だけで使い、送信も保存もしません。</p>
+    <div class="tool-notes"><section class="note-example"><h2>たとえば</h2><div><p>8,000の15%は1,200です。</p><p>45は60の75%です。</p><p>4,000が4,600になると、15%増えたことになります。</p></div></section><section class="note-how"><h2>計算のしかた</h2><div><p>値 = 全体 × 割合 ÷ 100</p><p>割合 = 部分 ÷ 全体 × 100</p><p>増減率 = (あとの値 − はじめの値) ÷ はじめの値（符号を除いた大きさ） × 100</p></div></section><section class="note-notes"><h2>知っておきたいこと</h2><div><p>増減率がマイナスなら、減ったということです。</p><p>10%増えてから10%減ると、はじめの値の99%になります。</p><p>−100が−50になったときも、増えたと数えます（50%）。</p></div></section></div>
+    <section class="tool-more"><h2>ほかの計算</h2><ul class="web-tools"><li><a href="../discount/">割引計算</a></li><li><a href="../split/">割り勘計算</a></li><li><a href="../unit-price/">単価比較</a></li><li><a href="../days/">日数計算</a></li></ul></section>
+  </div>
+  <section class="closing"><div class="wrap"><div><h2 aria-label="アプリならまとめて"><span class="phrase">アプリならまとめて</span></h2><p>アプリの電卓に200 + 10%と入れると、すぐに220と出ます。</p><p>電卓は無料です。</p>
+    <p class="note">電卓以外のツールはProで開きます。</p></div><a class="cta" href="https://apps.apple.com/app/id6762111699">App Storeで見る</a></div></section>
+</main>
+
+<footer class="wrap"><div class="credits"><strong>© TrueNorthLabs</strong><div><a href="../privacy.html">プライバシーポリシー</a><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">利用規約（EULA）</a><a href="https://www.tnorthlabs.com/contact">お問い合わせ</a></div></div>
+  <p>App Store、iPhone、iPad、MacはApple Inc.の商標です。</p>
+</footer>
+</body>
+</html>

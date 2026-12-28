@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Date Calculator | Days between dates, 100 days from today</title>
+<meta name="description" content="Count the days between two dates, or find the date a number of days from any day. The count including the first day is shown too.">
+<meta name="theme-color" content="#100f1e">
+<meta name="apple-itunes-app" content="app-id=6762111699, app-argument=smartcalc://open/tool.dateCalculator">
+<link rel="canonical" href="https://truenorthlab.github.io/smart-calculator/en/days/">
+<link rel="alternate" hreflang="ja" href="https://truenorthlab.github.io/smart-calculator/ja/days/">
+<link rel="alternate" hreflang="ko" href="https://truenorthlab.github.io/smart-calculator/ko/days/">
+<link rel="alternate" hreflang="en" href="https://truenorthlab.github.io/smart-calculator/en/days/">
+<link rel="alternate" hreflang="es" href="https://truenorthlab.github.io/smart-calculator/es/days/">
+<link rel="alternate" hreflang="hi" href="https://truenorthlab.github.io/smart-calculator/hi/days/">
+<link rel="alternate" hreflang="x-default" href="https://truenorthlab.github.io/smart-calculator/en/days/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="All in One Smart Calculator">
+<meta property="og:title" content="Date Calculator | Days between dates, 100 days from today">
+<meta property="og:description" content="Count the days between two dates, or find the date a number of days from any day. The count including the first day is shown too.">
+<meta property="og:url" content="https://truenorthlab.github.io/smart-calculator/en/days/">
+<meta property="og:image" content="https://truenorthlab.github.io/smart-calculator/assets/og/en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="32x32" href="../../assets/icon/32.png">
+<link rel="apple-touch-icon" href="../../assets/icon/180.png">
+<link rel="stylesheet" href="../../assets/style.css?v=0155d388b9">
+<script src="../../assets/tools.js?v=ac7165d1b1" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Date Calculator", "description": "Count the days between two dates, or find the date a number of days from any day. The count including the first day is shown too.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "inLanguage": "en", "url": "https://truenorthlab.github.io/smart-calculator/en/days/", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "TrueNorthLabs", "url": "https://www.tnorthlabs.com/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "All in One Smart Calculator", "item": "https://truenorthlab.github.io/smart-calculator/en/"}, {"@type": "ListItem", "position": 2, "name": "Date Calculator", "item": "https://truenorthlab.github.io/smart-calculator/en/days/"}]}]}</script>
+</head>
+<body>
+
+
+<header class="mast"><div class="wrap mast-inner">
+  <a class="brand" href="../"><img class="app-icon" src="../../assets/icon/180.png" width="180" height="180" alt=""><strong>All in One Smart Calculator</strong></a>
+  <nav class="sections"><a href="../#features">Features</a><a href="../#tools">All tools</a><a href="../#pro">Free and Pro</a><a href="../#faq">FAQ</a></nav>
+  <details class="switcher">
+    <summary aria-label="Language · English">
+      <span>Language</span><b>English</b>
+      <b class="language-code">EN</b>
+    </summary>
+    <ul class="languages"><li><a href="../../ja/days/" lang="ja" hreflang="ja">日本語</a></li><li><a href="../../ko/days/" lang="ko" hreflang="ko">한국어</a></li><li><a href="../../en/days/" lang="en" hreflang="en" aria-current="page">English</a></li><li><a href="../../es/days/" lang="es" hreflang="es">Español</a></li><li><a href="../../hi/days/" lang="hi" hreflang="hi">हिन्दी</a></li></ul>
+  </details>
+</div></header>
+<main class="tool-page">
+  <div class="wrap">
+    <nav class="crumbs"><a href="../">All in One Smart Calculator</a><span aria-current="page">Date Calculator</span></nav>
+    <div class="tool-intro"><h1 id="tool-title">Date Calculator</h1><p>Count the days between two dates, or find the date some days from now.</p></div>
+    <noscript><p>Turn on JavaScript in your browser to calculate.</p></noscript>
+    <div class="tool-forms">
+<form id="days-1" class="tool-form" data-tool="daysBetween" aria-labelledby="days-1-title">
+  <h2 id="days-1-title">How many days between?</h2><div class="inputs"><div class="fields"><div class="field date"><label for="daysBetween-from">Start date</label><input id="daysBetween-from" name="from" type="date" min="0001-01-01" max="9999-12-31" data-today="0"></div><div class="field date"><label for="daysBetween-to">End date</label><input id="daysBetween-to" name="to" type="date" min="0001-01-01" max="9999-12-31" data-today="100"></div></div></div>
+  <dl class="answers"><div class="answer main"><dt>Days</dt><dd><output name="days" for="daysBetween-from daysBetween-to">—</output></dd></div><div class="answer"><dt>Including the first day</dt><dd><output name="inclusive" for="daysBetween-from daysBetween-to" aria-live="off">—</output></dd></div><div class="answer"><dt>In weeks</dt><dd><output name="weeks" for="daysBetween-from daysBetween-to" aria-live="off" data-text="{weeks} wk {days} d">—</output></dd></div></dl>
+  <div class="errors" role="status"></div>
+</form>
+<form id="days-2" class="tool-form" data-tool="daysAfter" aria-labelledby="days-2-title">
+  <h2 id="days-2-title">What date is it before or after?</h2><div class="inputs"><div class="fields"><div class="field date"><label for="daysAfter-start">Start date</label><input id="daysAfter-start" name="start" type="date" min="0001-01-01" max="9999-12-31" data-today="0"></div><div class="field integer"><label for="daysAfter-count">Days</label><input id="daysAfter-count" name="count" value="100" autocomplete="off" inputmode="numeric" maxlength="8"></div><div class="field choice"><label for="daysAfter-direction">Direction</label><select id="daysAfter-direction" name="direction" data-number><option value="1" selected>after</option><option value="-1">before</option></select></div></div></div>
+  <dl class="answers"><div class="answer main"><dt>Date</dt><dd><output name="date" for="daysAfter-start daysAfter-count daysAfter-direction">—</output></dd></div></dl>
+  <div class="errors" role="status"><p data-error="range" hidden>Enter whole days without decimals.</p><p data-error="unreadable" hidden>One of the fields can&#x27;t be read as a number. Use only digits and a decimal point.</p></div>
+</form></div>
+    <p class="stays">The numbers you enter stay on this page and are never sent or saved.</p>
+    <div class="tool-notes"><section class="note-example"><h2>For example</h2><div><p>From March 2 to June 9, 2026 is 99 days.</p><p>That is 14 weeks and 1 day, or 100 days including the first day.</p></div></section><section class="note-how"><h2>How it works</h2><div><p>The first day is not counted.</p><p>To say &quot;day 100&quot;, use the count that includes the first day.</p></div></section><section class="note-notes"><h2>Good to know</h2><div><p>Choose &quot;before&quot; to go back in time.</p><p>Weekends and holidays are counted.</p></div></section></div>
+    <section class="tool-more"><h2>Other calculators</h2><ul class="web-tools"><li><a href="../percent/">Percentage Calculator</a></li><li><a href="../discount/">Discount Calculator</a></li><li><a href="../split/">Bill Splitter</a></li><li><a href="../unit-price/">Unit Price Calculator</a></li></ul></section>
+  </div>
+  <section class="closing"><div class="wrap"><div><h2>All of it in one app</h2><p>The Date Calculator in the app also shows your age and the days until your next birthday.</p>
+    <p class="note">Tools other than the calculator open with Pro.</p></div><a class="cta" href="https://apps.apple.com/app/id6762111699">View on the App Store</a></div></section>
+</main>
+
+<footer class="wrap"><div class="credits"><strong>© TrueNorthLabs</strong><div><a href="../privacy.html">Privacy Policy</a><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use (EULA)</a><a href="https://www.tnorthlabs.com/en/contact">Contact</a></div></div>
+  <p>App Store, iPhone, iPad and Mac are trademarks of Apple Inc.</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>日数計算 | あと何日か、100日後はいつか</title>
+<meta name="description" content="2つの日付の間が何日か、ある日から何日後がいつかを計算します。初日を含めた日数もいっしょに出ます。">
+<meta name="theme-color" content="#100f1e">
+<meta name="apple-itunes-app" content="app-id=6762111699, app-argument=smartcalc://open/tool.dateCalculator">
+<link rel="canonical" href="https://truenorthlab.github.io/smart-calculator/ja/days/">
+<link rel="alternate" hreflang="ja" href="https://truenorthlab.github.io/smart-calculator/ja/days/">
+<link rel="alternate" hreflang="ko" href="https://truenorthlab.github.io/smart-calculator/ko/days/">
+<link rel="alternate" hreflang="en" href="https://truenorthlab.github.io/smart-calculator/en/days/">
+<link rel="alternate" hreflang="es" href="https://truenorthlab.github.io/smart-calculator/es/days/">
+<link rel="alternate" hreflang="hi" href="https://truenorthlab.github.io/smart-calculator/hi/days/">
+<link rel="alternate" hreflang="x-default" href="https://truenorthlab.github.io/smart-calculator/en/days/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="スマート電卓">
+<meta property="og:title" content="日数計算 | あと何日か、100日後はいつか">
+<meta property="og:description" content="2つの日付の間が何日か、ある日から何日後がいつかを計算します。初日を含めた日数もいっしょに出ます。">
+<meta property="og:url" content="https://truenorthlab.github.io/smart-calculator/ja/days/">
+<meta property="og:image" content="https://truenorthlab.github.io/smart-calculator/assets/og/ja.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="32x32" href="../../assets/icon/32.png">
+<link rel="apple-touch-icon" href="../../assets/icon/180.png">
+<link rel="stylesheet" href="../../assets/style.css?v=0155d388b9">
+<script src="../../assets/tools.js?v=ac7165d1b1" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "日数計算", "description": "2つの日付の間が何日か、ある日から何日後がいつかを計算します。初日を含めた日数もいっしょに出ます。", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "inLanguage": "ja", "url": "https://truenorthlab.github.io/smart-calculator/ja/days/", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "TrueNorthLabs", "url": "https://www.tnorthlabs.com/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "スマート電卓", "item": "https://truenorthlab.github.io/smart-calculator/ja/"}, {"@type": "ListItem", "position": 2, "name": "日数計算", "item": "https://truenorthlab.github.io/smart-calculator/ja/days/"}]}]}</script>
+</head>
+<body>
+
+
+<header class="mast"><div class="wrap mast-inner">
+  <a class="brand" href="../"><img class="app-icon" src="../../assets/icon/180.png" width="180" height="180" alt=""><strong>スマート電卓</strong></a>
+  <nav class="sections"><a href="../#features">できること</a><a href="../#tools">ツール一覧</a><a href="../#pro">無料とPro</a><a href="../#faq">よくある質問</a></nav>
+  <details class="switcher">
+    <summary aria-label="言語 · 日本語">
+      <span>言語</span><b>日本語</b>
+      <b class="language-code">JA</b>
+    </summary>
+    <ul class="languages"><li><a href="../../ja/days/" lang="ja" hreflang="ja" aria-current="page">日本語</a></li><li><a href="../../ko/days/" lang="ko" hreflang="ko">한국어</a></li><li><a href="../../en/days/" lang="en" hreflang="en">English</a></li><li><a href="../../es/days/" lang="es" hreflang="es">Español</a></li><li><a href="../../hi/days/" lang="hi" hreflang="hi">हिन्दी</a></li></ul>
+  </details>
+</div></header>
+<main class="tool-page">
+  <div class="wrap">
+    <nav class="crumbs"><a href="../">スマート電卓</a><span aria-current="page">日数計算</span></nav>
+    <div class="tool-intro"><h1 id="tool-title">日数計算</h1><p>2つの日付の間が何日か、何日後がいつかを計算します。</p></div>
+    <noscript><p>計算するには、ブラウザのJavaScriptをオンにしてください。</p></noscript>
+    <div class="tool-forms">
+<form id="days-1" class="tool-form" data-tool="daysBetween" aria-labelledby="days-1-title">
+  <h2 id="days-1-title">あと何日？</h2><div class="inputs"><div class="fields"><div class="field date"><label for="daysBetween-from">始まりの日</label><input id="daysBetween-from" name="from" type="date" min="0001-01-01" max="9999-12-31" data-today="0"></div><div class="field date"><label for="daysBetween-to">終わりの日</label><input id="daysBetween-to" name="to" type="date" min="0001-01-01" max="9999-12-31" data-today="100"></div></div></div>
+  <dl class="answers"><div class="answer main"><dt>日数</dt><dd><output name="days" for="daysBetween-from daysBetween-to">—</output></dd></div><div class="answer"><dt>初日を含む</dt><dd><output name="inclusive" for="daysBetween-from daysBetween-to" aria-live="off">—</output></dd></div><div class="answer"><dt>週で数えると</dt><dd><output name="weeks" for="daysBetween-from daysBetween-to" aria-live="off" data-text="{weeks}週と{days}日">—</output></dd></div></dl>
+  <div class="errors" role="status"></div>
+</form>
+<form id="days-2" class="tool-form" data-tool="daysAfter" aria-labelledby="days-2-title">
+  <h2 id="days-2-title">何日後・何日前はいつ？</h2><div class="inputs"><div class="fields"><div class="field date"><label for="daysAfter-start">基準の日</label><input id="daysAfter-start" name="start" type="date" min="0001-01-01" max="9999-12-31" data-today="0"></div><div class="field integer"><label for="daysAfter-count">日数</label><input id="daysAfter-count" name="count" value="100" autocomplete="off" inputmode="numeric" maxlength="8"></div><div class="field choice"><label for="daysAfter-direction">前後</label><select id="daysAfter-direction" name="direction" data-number><option value="1" selected>後</option><option value="-1">前</option></select></div></div></div>
+  <dl class="answers"><div class="answer main"><dt>日付</dt><dd><output name="date" for="daysAfter-start daysAfter-count daysAfter-direction">—</output></dd></div></dl>
+  <div class="errors" role="status"><p data-error="range" hidden>日数は小数を使わずに入れてください。</p><p data-error="unreadable" hidden>数として読めない欄があります。数字と小数点だけで入力してください。</p></div>
+</form></div>
+    <p class="stays">入力した数字はこのページの中だけで使い、送信も保存もしません。</p>
+    <div class="tool-notes"><section class="note-example"><h2>たとえば</h2><div><p>2026年3月2日から6月9日までは99日です。</p><p>14週と1日で、初日を含めると100日目です。</p></div></section><section class="note-how"><h2>計算のしかた</h2><div><p>初日は数えません。</p><p>「何日目」を数えるときは、初日を含む日数を見てください。</p></div></section><section class="note-notes"><h2>知っておきたいこと</h2><div><p>過去の日付は「前」に切り替えると出ます。</p><p>土日も祝日もすべて数えます。</p></div></section></div>
+    <section class="tool-more"><h2>ほかの計算</h2><ul class="web-tools"><li><a href="../percent/">パーセント計算</a></li><li><a href="../discount/">割引計算</a></li><li><a href="../split/">割り勘計算</a></li><li><a href="../unit-price/">単価比較</a></li></ul></section>
+  </div>
+  <section class="closing"><div class="wrap"><div><h2 aria-label="アプリならまとめて"><span class="phrase">アプリならまとめて</span></h2><p>アプリの日付計算では、満年齢や次の誕生日までの日数もわかります。</p>
+    <p class="note">電卓以外のツールはProで開きます。</p></div><a class="cta" href="https://apps.apple.com/app/id6762111699">App Storeで見る</a></div></section>
+</main>
+
+<footer class="wrap"><div class="credits"><strong>© TrueNorthLabs</strong><div><a href="../privacy.html">プライバシーポリシー</a><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">利用規約（EULA）</a><a href="https://www.tnorthlabs.com/contact">お問い合わせ</a></div></div>
+  <p>App Store、iPhone、iPad、MacはApple Inc.の商標です。</p>
+</footer>
+</body>
+</html>

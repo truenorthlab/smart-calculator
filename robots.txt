@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://truenorthlab.github.io/smart-calculator/sitemap.xml
